@@ -528,6 +528,13 @@ body.scrolled .nav-logo img { width: 44px; height: 44px; }
 .intro-center { text-align: center; margin-left: auto; margin-right: auto; }
 .hl { color: var(--yellow); }
 
+/* ── Arbeiten: Kacheln mit YouTube-Vorschaubild ── */
+.wi-poster {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform 0.9s cubic-bezier(.16, 1, .3, 1), filter 0.5s;
+}
+.wi:hover .wi-poster, .wi:focus-visible .wi-poster { transform: scale(1.05); filter: brightness(1.1) saturate(1.1); }
+
 /* ── NACH-OBEN-BUTTON ── */
 .to-top {
   position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px));
